@@ -1,10 +1,22 @@
 <p align="center">
-  <img src="./banner.jpg" alt="Eng. Marwa Al-Rifaai" width="100%" />
+  <img src="./banner.svg" alt="Eng. Marwa Al-Rifaai" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ROLE-IT_TEACHING_ASSISTANT-BE185D?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PASSION-APP_DESIGN_&_UI/UX-DB2777?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/FOCUS-CLOUD_&_BIG_DATA-EC4899?style=for-the-badge" />
 </p>
 
 <h2 align="center">Hi there, I'm Eng. Marwa Al-Rifaai 👩‍💻✨</h2>
 
 > 🎓 **IT Teaching Assistant & Trainer** at Al-Jazeera University & International Technological Institute (ITEC). Passionate about **App Design**, teaching **Big Data, Cloud Computing, AI Applications, E-Commerce, Systems Analysis & Design, IS Fundamentals, and Computer Skills**.
+
+### 🌸 My Tech & Academic Orbit
+
+<p align="center">
+  <img src="./orbit.svg" alt="Marwa Tech & Academic Orbit" width="100%" />
+</p>
 
 ### 📚 Teaching, Training & Design Focus
 
@@ -14,19 +26,6 @@
 | 🤖 **AI & E-Commerce** | AI Applications for Business & E-Commerce systems | `Python`, `AI Tools`, `Digital Commerce` |
 | 📐 **Systems & IS** | Systems Analysis & Design, IS Fundamentals & Computer Skills | `ERD`, `UML`, `DFD`, `SQL / NoSQL` |
 | 📱 **App Design & Dev** | Designing & building modern mobile and web apps | `Flutter`, `Dart`, `UI/UX`, `TypeScript`, `Next.js` |
-
-### 🌸 My Teaching & Design Workflow
-
-```mermaid
-flowchart LR
-    A["📐 Systems Analysis<br/>ERD / UML / IS"] --> B["🎨 App Design & Dev<br/>Flutter / UI-UX / Next.js"]
-    B --> C["☁️ Cloud & Big Data<br/>Colab / Hadoop / Docker"]
-    C --> D["🎓 Teaching & Training<br/>AI / E-Commerce / Labs"]
-    style A fill:#FCE7F3,stroke:#DB2777,color:#831843
-    style B fill:#FCE7F3,stroke:#DB2777,color:#831843
-    style C fill:#FCE7F3,stroke:#DB2777,color:#831843
-    style D fill:#FCE7F3,stroke:#DB2777,color:#831843
-```
 
 ### 🛠️ Tech Stack
 
@@ -43,6 +42,5 @@ flowchart LR
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=EngMarwahassan24&show_icons=true&title_color=BE185D&icon_color=EC4899&text_color=374151&bg_color=FDF2F8&border_color=F9A8D4" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EngMarwahassan24&layout=compact&title_color=BE185D&text_color=374151&bg_color=FDF2F8&border_color=F9A8D4" />
+  <img src="https://github-readme-stats.vercel.app/api?username=EngMarwahassan24&show_icons=true&title_color=BE185D&icon_color=EC4899&text_color=831843&bg_color=FDF2F8&border_color=F472B6" />
 </p>

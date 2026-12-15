@@ -1,31 +1,45 @@
-<p align="center">
-  <img src="./banner.svg" alt="Eng. Marwa Al-Rifaai" width="100%" />
-</p>
+<svg width="900" height="310" viewBox="0 0 900 310" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgPink2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#BE185D" />
+      <stop offset="100%" stop-color="#F472B6" />
+    </linearGradient>
+  </defs>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/ROLE-IT_TEACHING_ASSISTANT-BE185D?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/PASSION-APP_DESIGN_&_UI/UX-DB2777?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/FOCUS-CLOUD_&_BIG_DATA-EC4899?style=for-the-badge" />
-</p>
+  <rect width="900" height="310" rx="20" fill="url(#bgPink2)" />
+  <circle cx="800" cy="260" r="140" fill="#FFFFFF" opacity="0.08" />
+  <circle cx="100" cy="50" r="90" fill="#FFFFFF" opacity="0.08" />
 
-<h3 align="center">Hello, I'm Eng. Marwa Al-Rifaai 👩‍💻✨</h3>
+  <text x="36" y="40" fill="#FFFFFF" font-family="sans-serif" font-size="15" font-weight="800" letter-spacing="1">MARWA TECH &amp; ACADEMIC ORBIT</text>
+  <text x="36" y="58" fill="#FCE7F3" font-family="sans-serif" font-size="11">Big Data  •  Cloud  •  App Design  •  Systems Analysis  •  AI</text>
 
-<p align="center">
-  <img src="./orbit.svg" alt="Marwa Tech & Academic Orbit" width="100%" />
-</p>
+  <line x1="450" y1="126" x2="450" y2="92" stroke="#FDF2F8" stroke-width="1.5" stroke-dasharray="4 4" />
+  <line x1="450" y1="224" x2="450" y2="246" stroke="#FDF2F8" stroke-width="1.5" stroke-dasharray="4 4" />
+  <line x1="400" y1="175" x2="265" y2="175" stroke="#FDF2F8" stroke-width="1.5" stroke-dasharray="4 4" />
+  <line x1="500" y1="175" x2="635" y2="175" stroke="#FDF2F8" stroke-width="1.5" stroke-dasharray="4 4" />
 
-### 🛠️ Tech Stack & Tools
-<p align="center">
-  <img src="https://img.shields.io/badge/Flutter-EC4899?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-BE185D?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma_&_UI/UX-F472B6?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-DB2777?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-9D174D?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google_Colab-BE185D?style=for-the-badge&logo=googlecolab&logoColor=white" />
-  <img src="https://img.shields.io/badge/Apache_Hadoop-EC4899?style=for-the-badge&logo=apachehadoop&logoColor=white" />
-</p>
+  <circle cx="450" cy="175" r="46" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-dasharray="4 4" opacity="0.7" />
+  <circle cx="450" cy="175" r="36" fill="#831843" fill-opacity="0.55" stroke="#FFFFFF" stroke-width="2.2" />
+  <text x="450" y="172" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="13" font-weight="800">MARWA</text>
+  <text x="450" y="188" text-anchor="middle" fill="#FCE7F3" font-family="sans-serif" font-size="9.5" font-weight="600">IT &amp; DESIGN</text>
 
-### 📊 GitHub Activity
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=EngMarwahassan24&show_icons=true&title_color=BE185D&icon_color=EC4899&text_color=831843&bg_color=FDF2F8&border_color=F472B6" />
-</p>
+  <rect x="350" y="38" width="200" height="52" rx="12" fill="#831843" fill-opacity="0.45" stroke="#FDF2F8" stroke-width="1.5" />
+  <circle cx="370" cy="57" r="4.5" fill="#FFFFFF" />
+  <text x="382" y="61" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="700">BIG DATA &amp; CLOUD</text>
+  <text x="370" y="79" fill="#FCE7F3" font-family="sans-serif" font-size="10">Hadoop • Colab • Docker</text>
+
+  <rect x="350" y="246" width="200" height="52" rx="12" fill="#831843" fill-opacity="0.45" stroke="#FDF2F8" stroke-width="1.5" />
+  <circle cx="370" cy="265" r="4.5" fill="#FFFFFF" />
+  <text x="382" y="269" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="700">AI &amp; E-COMMERCE</text>
+  <text x="370" y="287" fill="#FCE7F3" font-family="sans-serif" font-size="10">Business AI • Digital Commerce</text>
+
+  <rect x="55" y="148" width="210" height="54" rx="12" fill="#831843" fill-opacity="0.45" stroke="#FDF2F8" stroke-width="1.5" />
+  <circle cx="75" cy="168" r="4.5" fill="#FFFFFF" />
+  <text x="87" y="172" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="700">APP DESIGN &amp; DEV</text>
+  <text x="75" y="190" fill="#FCE7F3" font-family="sans-serif" font-size="10">Flutter • UI/UX • Next.js</text>
+
+  <rect x="635" y="148" width="210" height="54" rx="12" fill="#831843" fill-opacity="0.45" stroke="#FDF2F8" stroke-width="1.5" />
+  <circle cx="655" cy="168" r="4.5" fill="#FFFFFF" />
+  <text x="667" y="172" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="700">SYSTEMS &amp; IS</text>
+  <text x="655" y="190" fill="#FCE7F3" font-family="sans-serif" font-size="10">ERD • UML • SQL / NoSQL</text>
+</svg>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.jpg" alt="Eng. Marwa Al-Rifaai" width="100%" />
+  <img src="https://raw.githubusercontent.com/EngMarwahassan24/EngMarwahassan24/main/banner.svg" alt="Eng. Marwa Al-Rifaai" width="100%" />
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 ### 🌸 My Tech & Academic Orbit
 
 <p align="center">
-  <img src="./orbit.jpg" alt="Marwa Tech & Academic Orbit" width="100%" />
+  <img src="https://raw.githubusercontent.com/EngMarwahassan24/EngMarwahassan24/main/orbit.svg" alt="Marwa Tech & Academic Orbit" width="100%" />
 </p>
 
 ### 📚 Teaching, Training & Design Focus
